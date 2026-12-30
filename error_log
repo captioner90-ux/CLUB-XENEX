@@ -1,0 +1,8 @@
+[30-May-2026 07:01:42 UTC] PHP Notice:  Undefined variable: conn in /home/yaar512298/public_html/nayakaphalitansa_mulaka_unohs_aidudi.php on line 6
+[30-May-2026 07:01:42 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/yaar512298/public_html/nayakaphalitansa_mulaka_unohs_aidudi.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/yaar512298/public_html/nayakaphalitansa_mulaka_unohs_aidudi.php on line 6
+[30-May-2026 12:31:48 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/yaar512298/public_html/trx10.php on line 49
+[30-May-2026 12:31:48 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/yaar512298/public_html/trx10.php on line 49
+[30-May-2026 12:31:48 Asia/Kolkata] PHP Notice:  Trying to access array offset on value of type null in /home/yaar512298/public_html/trx10.php on line 49
